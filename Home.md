@@ -10,30 +10,30 @@ Gesture是一款手势识别视图，9个原型触碰区分别代表数字1~9，
 **注意** 手势滑动区不可重复，即手势密码不可重复，如12369871，识别出来的结果将会去除重复数字1，即1236987
 ### 属性&接口
 ### 使用
-* 在资源文件添加GestureView
-*     <com.yml.ui.widget.gesture.GestureView
-*         android:id="@+id/gv"
-*         android:layout_width="match_parent"
-*         android:layout_height="500dp"
-*         android:padding="20dp"
-*         app:layout_constraintBottom_toBottomOf="parent"
-*         app:default_color="@android:color/black"
-*         app:selected_color="@android:color/holo_green_light"
-*         app:error_color="@android:color/holo_orange_light"
-*         app:password="12369"
-*         app:space="40dp"
-*         app:checkout_time="2000"
-*         tools:ignore="MissingConstraints" />
+*  在资源文件添加GestureView
+     <com.yml.ui.widget.gesture.GestureView
+         android:id="@+id/gv"
+         android:layout_width="match_parent"
+         android:layout_height="500dp"
+         android:padding="20dp"
+         app:layout_constraintBottom_toBottomOf="parent"
+         app:default_color="@android:color/black"
+         app:selected_color="@android:color/holo_green_light"
+         app:error_color="@android:color/holo_orange_light"
+         app:password="12369"
+         app:space="40dp"
+         app:checkout_time="2000"
+         tools:ignore="MissingConstraints" />
 * 添加识别结果回调
-*         gestureView.setResultListener(new OnResultListener() {
-*             @Override
-*             public void onError(String result) {
-*                 Toast.makeText(MainActivity.this, "input error: " + result, Toast.LENGTH_SHORT).show();
-*             }
+         gestureView.setResultListener(new OnResultListener() {
+             @Override
+             public void onError(String result) {
+                 Toast.makeText(MainActivity.this, "input error: " + result, Toast.LENGTH_SHORT).show();
+             }
 
-*             @Override
-*             public void onSuccess(String result) {
-*                 Toast.makeText(MainActivity.this, "input success: " + result, Toast.LENGTH_SHORT).show();
-*             }
-*         });
+             @Override
+            public void onSuccess(String result) {
+                 Toast.makeText(MainActivity.this, "input success: " + result, Toast.LENGTH_SHORT).show();
+             }
+         });
 

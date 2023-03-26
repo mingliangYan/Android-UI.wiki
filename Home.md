@@ -42,3 +42,7 @@ Gesture是一款手势识别视图，9个原型触碰区分别代表数字1~9，
              }
          });
 
+## 3、ViewPagerPlus
+### 介绍
+ViewPagerPlus支持ViewPager中元素轮播，页面缩放功能。
+

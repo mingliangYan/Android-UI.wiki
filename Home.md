@@ -3,8 +3,13 @@ Welcome to the Android-UI wiki!
 # Android-UI是一款Android开发中常用的UI库，目前只包括手势键盘(GestureView)，后续会添加其他。
 
 ## 1、集成
-## 2、使用
-### 在资源文件添加GestureView
+## 2、GestureView
+### 介绍
+Gesture是一款手势识别视图，9个原型触碰区分别代表数字1~9，触碰动作结束时会以数字字符串的形式回调结果。
+开发者可自定义识别成功和失败时图形颜色、间距、密码等。
+**注意** 手势滑动区不可重复，即手势密码不可重复，如12369871，识别出来的结果将会去除重复数字1，即1236987
+![GestureView演示](D:\WeChat\Data\WeChat Files\wxid_3n5iaq25rfrl22\FileStorage\Video\2023-03.gesture.mp4)
+在资源文件添加GestureView
     <com.yml.ui.widget.gesture.GestureView
         android:id="@+id/gv"
         android:layout_width="match_parent"
